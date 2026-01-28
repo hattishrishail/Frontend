@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ToDos List</title>
+</head>
+<body>  
+    <div class="main-container">
+        <input type="text" placeholder="Enter your task" id="uservalue" >
+        <button onclick="status()">Add</button>
+        <ol id="usertask"></ol>
+    </div>
+ <script>
+      let userinput = document.getElementById("uservalue");//input
+           let userstatus = document.getElementById("usertask");
+           let arr=[];
+            function status(){
+                console.log("button clicked");
+             
+                 if(userinput.value===""){
+                alert("please enter any task"); 
+            }else{
+                // userstatus.textContent=userinput.value;
+                
+                arr.push(userinput.value);
+                console.log(arr);
+                render();
+            }
+        }
+            function render(){
+
+                userstatus.innerHTML=" ";
+               arr.forEach((value,index)=>{
+                    let li = document.createElement("li");
+                    li.textContent=value;
+                    userstatus.appendChild(li);
+
+                    let button=document.createElement("button");
+                    button.textContent="Edit";
+                    button.onclick=function(){
+                        let modifyvalue = prompt("enter new value",value);
+                        arr[index]=modifyvalue;
+                       render();
+                        console.log(arr);
+                    }
+                    li.append(button)
+
+                     let deletebutton=document.createElement("button");
+                    deletebutton.textContent="delete";
+                    deletebutton.onclick=function(){
+                        arr.splice(index,1);
+                        render();
+                    }
+                    li.append(deletebutton)
+                })
+                userinput.value=" ";
+            }
+ </script>
+</body>
+</html>

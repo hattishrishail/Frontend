@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .button-style-container{
+            display: flex;
+            flex-direction: column;
+            gap: 80px;
+        }
+        .box{
+            height: 50px;
+            width: 50px;
+            border: 2px solid black;
+            border-radius: 50%;
+            margin: 20px;
+        }
+        .main{
+            display: flex;
+            
+        }
+        
+    .buttons {
+        display: block;
+        margin: 15px 0;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        background: #7676b8;
+        color: rgb(190, 131, 131)
+    }
+    
+    .traffic-light {
+        background: #555592;
+        padding: 20px;
+        border-radius: 30px;
+        width: 90px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center; 
+    }
+
+    .light {
+        width: 50px;
+        height: 50px;
+        background: gray;
+        border-radius: 50%;
+    }
+    </style>
+</head>
+<body>
+    <h1>Traffic signals</h1>
+    <div class="main">
+
+        <div class="button-style-container">
+        <div>
+            <button id="stop" onclick="stop()">Stop</button>
+        </div>
+        
+        <div>
+            <button id="ready" onclick="ready()">Ready</button>
+        </div>
+        <div>
+            <button id="go" onclick="go()">Go</button>
+        </div>
+    </div>
+
+    <div>
+        <div class="box" id="redlight"></div>
+        <div class="box" id="yellowlight"></div>
+        <div class="box" id="greenlight"></div>
+    </div>
+
+    </div>
+
+
+    <script>
+        let stopbutton = document.getElementById("stop");
+        let readybutton = document.getElementById("ready");
+        let gobutton = document.getElementById("go");
+
+        let redsignal = document.getElementById("redlight");
+        let readysignal = document.getElementById('yellowlight');
+        let gosignal = document.getElementById("greenlight");
+
+        function stop(){
+            stopbutton.style.backgroundColor="red";
+            redsignal.style.backgroundColor="red";
+            gobutton.style.backgroundColor="white";
+            gosignal.style.backgroundColor="white";
+               readybutton.style.backgroundColor="white";
+            readysignal.style.backgroundColor="white";
+
+        }
+
+        function ready(){
+            readybutton.style.backgroundColor="yellow";
+            readysignal.style.backgroundColor="yellow";
+             stopbutton.style.backgroundColor="white";
+            redsignal.style.backgroundColor="white";
+             gobutton.style.backgroundColor="white";
+            gosignal.style.backgroundColor="white";
+
+        }
+
+        function go(){
+            gobutton.style.backgroundColor="green";
+            gosignal.style.backgroundColor="green";
+             readybutton.style.backgroundColor="white";
+            readysignal.style.backgroundColor="white";
+
+            stopbutton.style.backgroundColor="white";
+            redsignal.style.backgroundColor="white";
+        }
+    </script>
+    </style>
+</head>
+<body>
+    
+</body>
+</html>

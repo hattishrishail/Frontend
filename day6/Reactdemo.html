@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    
+    <!-- <div id="root">
+        <div>
+            <h1></h1>
+        </div>
+    </div> -->
+    <div id="root"></div>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script>
+    // React.createElement("div",{class:"xyz"},"hello goodmonrning");
+
+    let h1tag = React.createElement("div",{class:"xyz"},[
+        React.createElement("h1",{class:"hstyle"},"hello good morning"),
+        React.createElement("p",{class:"hstyle"},"hello good morning"),
+        React.createElement("button",{class:"hstyle"},"hello good morning")
+    ]
+    ) ;
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(h1tag);
+
+
+</script>
+</body>
+</html>

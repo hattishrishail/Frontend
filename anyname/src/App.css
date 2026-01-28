@@ -1,0 +1,14 @@
+.button {
+  margin: 5px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.div {
+  margin-bottom: 10px;
+}
+
+.menuitems {
+  color: #b31f1f;
+  background-color: bisque;
+}

@@ -1,0 +1,16 @@
+<style>
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-items: center;
+    align-items: center;
+    height: 100vh;
+}
+.box{
+    width: 60px;
+    height: 50px;
+    background-color: blue;
+    border: radius 100px;
+    
+}

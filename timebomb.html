@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title>Document</title> 
+</head>
+<body>
+  
+    <div> 
+    <input id=inputid type="text" placeholder="enter how many students leaving">
+    <button id="buttonid">Check</button>
+    <h1 id="h1id"></h1>
+    </div>
+    
+    <script>
+        let uservalue = document.getElementById("inputid");
+        let h1tag= document.getElementById("h1id");
+        let button = document.getElementById("buttonid");
+        button.addEventListener("click",function(){
+            if(uservalue.value==""){
+                alert("please enter how many leaving the college");
+            }
+            else{
+                let userenteredValue = parseInt(uservalue.value);
+                if(userenteredValue===60){
+                    h1tag.textContent="you guys are safe";
+                    clearInterval(timerid);
+                }
+            }
+        })
+        let count=0
+
+
+        let timerid = setInterval(()=>{
+            if (count===15){
+                h1tag.textContent="your Enemy is blast";
+                clearInterval(timerid);
+            }else{
+                h1tag.textContent=count;
+            count=count+1;
+            }
+            
+        },1000);
+    </script>
+</body>
+</html>

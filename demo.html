@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="main_heading"> hello how are you</h1>
+    <button id="change_button" onclick="changeheading()">change heading</button>
+     <button onclick="goback()">Go back</button>
+    <script>
+        let heading=document.getElementById("main_heading");  
+
+        console.log(heading);
+
+        function changeheading(){
+            heading.textContent="I am Fine";
+            document.getElementById("main_heading").style.color="blue";
+        }
+        function goback(){
+         heading.textContent="hello how are you"; 
+         heading.style.color="green";  
+        }
+    </script>
+</body>
+</html>   

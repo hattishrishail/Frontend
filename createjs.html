@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let main=document.getElementById("main-box");
+
+        let h2tag = document.createElement("h2");
+        h2tag.textContent="Hello!!";
+        h2tag.style.color="blue";
+        h2tag.style.fontFamily="Gill Sans";
+        main.appendChild(h2tag);
+
+        let parah = document.createElement("p");
+        parah.textContent="This is paragraph";
+        parah.style.color="green";
+        h2tag.style.fontFamily="Gill Sans";
+        main.appendChild(parah);
+
+        let btn = document.createElement("button");
+        btn.textContent="SUBMIT";
+        btn.style.backgroundColor="red";
+        btn.style.color="white";
+        btn.style.height="60px";
+        btn.style.width="100px";
+        btn.style.border="1px solid green";
+        btn.style.borderRadius="10px";
+        main.appendChild(btn)
+    </script>
+    <script>
+       
+       let divtag=buttontag.createElement("div");
+       
+       document.body.appendChild(divtag);
+
+        let h1tag = document.createElement("h1");
+        h1tag.textContent="hello good morning";
+        divtag.appendChild(h1tag);
+
+        let changebutton = document.createElement("button");
+        changebutton.textContent="changeHeading";
+        changebutton.onclick=function(){
+            h1tag.textContent="Hello good afternoon";
+        }
+        divtag.appendChild(changebutton);
+
+        let gobackbutton = document.createElement("button");
+        gobackbutton.textContent="Goback";
+        gobackbutton.onclick=function(){
+            h1tag.textContent="hello good morning";
+        }
+        divtag.appendChild(gobackbutton)      
+    </script>
+    
+</body>
+</html>       

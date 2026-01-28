@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>  
+</head>
+<body>
+    <script>
+        console.log("hello");
+   let time= setTimeout(()=>{
+        console.log("timer executed")
+    },1000);
+
+    let timer1= setTimeout(()=>{
+        console.log("timer executed 0 seconds")
+    },0);
+    console.log(timer);
+
+    let timer2= setTimeout(()=>{
+        console.log("timer executed 2 seconds ")
+    },2000);
+
+    function message(){
+        console.log("message printed");
+    }
+    message();
+
+    console.log("end");
+    </script>
+    <script>
+   function add(a,b){
+            console.log("add function called");
+            console.log(a+b);  
+        }
+        
+         function sub(another){
+            another(20,3);
+            console.log("function called");
+
+        }
+        sub(add);
+    
+    </script>
+    <script> 
+    let count=0;
+     let timer = setInterval(()=>{
+        count=count+1;
+        if (count==5){ 
+            console.log("timer stop");
+            clearInterval(timer);
+        }else{
+            console.log("timer executed");
+        }
+        
+    },3000) ;
+
+    console.log(timer); 
+    </script>
+    
+</body>
+</html>

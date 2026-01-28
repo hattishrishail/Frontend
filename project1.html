@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>DOM</title>
+   <style>
+        .main-container{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+           background-color: black;
+           height: 100vh;
+
+        }
+        .cat-style{
+            height: 40vh;
+            width: 40vw;
+        }
+        .bulb-style{
+            height: 40vh;
+            width: 40vw;
+        }
+        .switch-on{
+            padding: 10px;
+            margin: 5px;
+            font-size: 30px;
+            border-radius: 10px;
+            background-color: green;
+        }
+        .switch-off{
+            padding: 10px;
+            margin: 5px;
+            font-size: 30px;
+            border-radius: 10px;
+            background-color: red;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+
+        <img src="https://www.shutterstock.com/image-photo/3-series-bare-light-bulbs-260nw-2528746959.jpg" alt="bulb-image" class="bulb-style" id="buldid">
+        <img src="https://thumbs.dreamstime.com/b/black-white-cat-back-playful-mood-lay-her-88859405.jpg" alt="cat image" class="cat-style" id="catid">
+
+        <div>
+            <button class="switch-on" onclick="bulbon()">switch on</button>
+            <button class="switch-off" onclick="bulboff()">switch of</button>
+        </div>
+    </div>
+    
+    <script>
+        let bulbimage = document.getElementById("buldid");
+        let catimage = document.getElementById("catid");
+        console.log(bulbimage);
+        console.log(catimage);
+
+        function bulbon(){
+
+            bulbimage.src="https://www.shutterstock.com/image-photo/3-series-bare-light-bulbs-260nw-2528746959.jpg";
+            catimage.src="https://thumbs.dreamstime.com/b/black-white-cat-back-playful-mood-lay-her-88859405.jpg";
+
+        }
+
+        function bulboff(){
+            bulbimage.src="https://www.shutterstock.com/image-photo/isolated-light-bulb-hanging-black-260nw-2375080455.jpg";
+            catimage.src="https://t4.ftcdn.net/jpg/02/64/41/73/360_F_264417349_JgK2KwhBMnxRZMq9WktffH2i4ZOuUyOe.jpg";
+        }
+    </script>
+    </body>
+    </html>

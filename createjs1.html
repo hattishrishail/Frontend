@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+    <style>
+        .h1-style{
+        color: chocolate;
+        background-color: crimson;
+        }
+    </style>
+</head>
+<body>
+   <script>
+
+       let divta = document.createElement("div");
+       document.body.appendChild(divtag);
+
+       let h1tag = document.createElement("h1");
+       h1tag.textContent="Hi good Morning";
+    //    h1tag.style.color="red";
+    // h1tag.classList.add("h1-style");
+       h1tag.id="h1_id";
+       divtag.appendChild(h1tag);
+
+
+        let divtag1 = document.createElement("div");
+       document.body.appendChild(divtag1); 
+
+       let buttontag = document.createElement("button");
+       buttontag.textContent="Goback";
+       buttontag.onclick=function(){
+        // alert('button clicked'); 
+        h1tag.textContent="goback";
+       }
+       divtag1.appendChild(buttontag)
+   </script> 
+   <script>
+       let divtag=buttontag.createElement("div");
+       
+       document.body.appendChild(divtag);
+
+        let h1tag = document.createElement("h1");
+        h1tag.textContent="hello good morning";
+        divtag.appendChild(h1tag);
+
+        let changebutton = document.createElement("button");
+        changebutton.textContent="changeHeading";
+        changebutton.onclick=function(){
+            h1tag.textContent="Hello good afternoon";
+        }
+        divtag.appendChild(changebutton);
+
+        let gobackbutton = document.createElement("button");
+        gobackbutton.textContent="Goback";
+        gobackbutton.onclick=function(){
+            h1tag.textContent="hello good morning";
+        }
+        divtag.appendChild(gobackbutton);
+   </script>
+</body>
+</html>

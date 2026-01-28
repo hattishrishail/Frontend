@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    
+    <input type="text" id="uservalue">
+    <button onclick="submit()">submit</button>
+    <h1 id="status"></h1>
+
+    <script>
+       const x = Math.ceil(Math.random()*100);
+        console.log("Random number is :",x);
+
+    let usernumber = document.getElementById("uservalue");
+    let result = document.getElementById("status");
+    console.log(usernumber);
+    function submit(){
+        console.log(usernumber.value);
+
+
+        
+
+        if (x > usernumber.value) {
+            result.textContent="greter";
+        } else if (x < usernumber.value) {
+            result.textContent="lower";
+        } else {
+            result.textContent="you win";
+        };
+
+
+    }
+</script>
+</body>
+</html>  

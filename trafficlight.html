@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Light</title>
+    <style>
+    body {
+        background: #afd7eb;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    .container {
+        display: flex;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .buttons button {
+        display: block;
+        margin: 15px 0;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        background: #7676b8;
+        color: rgb(190, 131, 131);
+    }
+
+    .traffic-light {
+        background: #555592;
+        padding: 20px;
+        border-radius: 30px;
+        width: 50px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center; 
+    }
+
+    .light {
+        width: 50px;
+        height: 50px;
+        background: gray;
+        border-radius: 50%;
+    }
+</style>
+</head>
+<body>
+
+<div>
+    <h1>Traffic Light</h1>
+    <div class="container">
+        <div class="buttons">
+            <button onclick="stopLight()">Stop</button>
+            <button onclick="readyLight()">Ready</button>
+            <button onclick="goLight()">Go</button>
+        </div>
+
+        <div class="traffic-light">
+            <div id="red" class="light"></div>
+            <div id="yellow" class="light"></div>
+            <div id="green" class="light"></div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function resetLights() {
+        document.getElementById("red").style.background = "gray";
+        document.getElementById("yellow").style.background = "gray";
+        document.getElementById("green").style.background = "gray";
+    }
+
+    function stopLight() {
+        resetLights();
+        document.getElementById("red").style.background = "red";
+    }
+
+    function readyLight() {
+        resetLights();
+        document.getElementById("yellow").style.background = "yellow";
+    }
+
+    function goLight() {
+        resetLights();
+        document.getElementById("green").style.background = "green";
+    }
+</script>
+</body>
+</html>

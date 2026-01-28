@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Document</title>
+</head>
+<body>
+  <button id="myButton">Click me</button>
+    <p id="demo"></p>
+<script>
+    const button = document.getElementById("myButton");
+const paragraph = document.getElementById("demo");
+
+
+button.addEventListener("mouseenter", function (){
+  paragraph.innerText = "The button was clicked!";
+});
+
+</script>  
+</body>
+</html>
